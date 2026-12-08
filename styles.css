@@ -52,7 +52,7 @@
 
 /* V27: destaque discreto para reposições com prazo vencido. */
 .makeupOverdue{background:#fff0dc;color:#83520e;border:1px solid #e8cfaa}
-/* V29 · Proyecto Verano */
+/* V30 · Proyecto Verano */
 .summer-package{padding:13px;border:1px solid #dce8df;border-radius:13px;background:#fbfefc;margin:10px 0}
 .summer-bars{display:flex;gap:4px;margin:13px 0 8px;min-height:17px}
 .summer-bars span{flex:1;background:#d8eee0;border-radius:4px;min-width:1px}
