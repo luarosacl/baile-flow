@@ -31,3 +31,9 @@ Funciona todavía con `localStorage` local, sin sincronización entre dispositiv
 - Los ciclos que tienen todas las clases resueltas, incluidas las convertidas, se consideran concluidos.
 - Los créditos manuales sin ciclo siguen disponibles, pero no cierran automáticamente clases.
 - Hacer backup antes de actualizar.
+
+## V29.2 — anulación segura de créditos duplicados
+- En Paquetes > Migración de créditos > Créditos registrados, botón «Anular crédito duplicado». Requiere confirmación y motivo.
+- Un crédito ya usado en un paquete NO puede anularse desde esta función; se requiere revisión de la compra.
+- La anulación mantiene el registro con saldo cero, fecha y motivo. Si ese crédito había convertido clases, revierte únicamente sus vínculos.
+- No modifica ningún pago histórico, otros créditos o compras. Exportar backup actual antes de instalar esta actualización.
