@@ -1,4 +1,4 @@
-# Baile Flow V30 — Proyecto Verano
+# Baile Flow V31 — Proyecto Verano
 
 Basado en el código original V28.1; conserva la gestión histórica de clases, ciclos, reposiciones y finanzas. Agrega la sección **Paquetes** para Iquique.
 
@@ -21,7 +21,7 @@ Funciona todavía con `localStorage` local, sin sincronización entre dispositiv
 ## Advertencias
 - La importación de backups reemplaza los datos de este navegador; exporta antes de importar.
 - Las clases de Iquique de verano se registran en la nueva sección **Paquetes**, independientemente de las turmas históricas. Revisar/actualizar las turmas activas antiguas conforme al calendario real para evitar duplicar la agenda.
-- Después de instalar, verificar que la cabecera diga V30 y comprobar la información antes de registrar nuevas operaciones.
+- Después de instalar, verificar que la cabecera diga V31 y comprobar la información antes de registrar nuevas operaciones.
 
 
 ## Migración con trazabilidad
@@ -39,8 +39,17 @@ Funciona todavía con `localStorage` local, sin sincronización entre dispositiv
 - No modifica ningún pago histórico, otros créditos o compras. Exportar backup actual antes de instalar esta actualización.
 
 ## Identificación de versión
-- La cabecera visible muestra «V30».
-- La pestaña del navegador muestra «Baile Flow · V30».
-- El README y el manifiesto reflejan V30.
+- La cabecera visible muestra «V31».
+- La pestaña del navegador muestra «Baile Flow · V31».
+- El README y el manifiesto reflejan V31.
 - Los archivos JS/CSS usan un nuevo identificador de caché para facilitar la carga de la versión actualizada.
-- El backup exportado indica `version: V30`.
+- El backup exportado indica `version: V31`.
+
+
+## Cambios V31 — asistencia y pagos retroactivos
+- Se permite crear clases con fechas anteriores a la fecha actual y marcar asistencias pasadas.
+- Las asistencias anteriores a la fecha real de compra **exigen confirmación explícita**, pero no se falsifica ni modifica la fecha del pago.
+- La activación se recalcula desde la primera asistencia histórica registrada cuando corresponda; las fechas de validez se calculan cronológicamente.
+- Se verifica que todas las asistencias del paquete estén dentro de los 30 días (más prórrogas y congelamientos), incluso cuando se registran fuera de orden.
+- Las compras permiten fecha real retroactiva. Un error en la fecha de pago registrada puede corregirse en «Paquete > Más opciones > Gestión excepcional» con motivo y rastro administrativo.
+- Mantiene intactas las funciones de gestión de crédito antiguo y anulación de duplicados de V30.
