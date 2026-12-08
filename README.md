@@ -22,3 +22,12 @@ Funciona todavía con `localStorage` local, sin sincronización entre dispositiv
 - La importación de backups reemplaza los datos de este navegador; exporta antes de importar.
 - Las clases de Iquique de verano se registran en la nueva sección **Paquetes**, independientemente de las turmas históricas. Revisar/actualizar las turmas activas antiguas conforme al calendario real para evitar duplicar la agenda.
 - Esta es una versión candidata y debe probarse con una copia del backup antes de usarse en producción.
+
+
+## V29.1 — migración con trazabilidad
+- Cada clase migrada se vincula a un crédito con su identificador. No altera presencias históricas ni los pagos antiguos.
+- Créditos registrados en V29 pueden vincularse a clases pendientes sin generar un nuevo crédito.
+- No se permite duplicar vínculos por clase ni generar crédito adicional desde un mismo ciclo.
+- Los ciclos que tienen todas las clases resueltas, incluidas las convertidas, se consideran concluidos.
+- Los créditos manuales sin ciclo siguen disponibles, pero no cierran automáticamente clases.
+- Hacer backup antes de actualizar.
