@@ -52,3 +52,15 @@
 
 /* V27: destaque discreto para reposições com prazo vencido. */
 .makeupOverdue{background:#fff0dc;color:#83520e;border:1px solid #e8cfaa}
+/* V29 · Proyecto Verano */
+.summer-package{padding:13px;border:1px solid #dce8df;border-radius:13px;background:#fbfefc;margin:10px 0}
+.summer-bars{display:flex;gap:4px;margin:13px 0 8px;min-height:17px}
+.summer-bars span{flex:1;background:#d8eee0;border-radius:4px;min-width:1px}
+.summer-bars span.used{background:#176b4a}
+.summer-pill{font-size:11px;font-weight:800;border-radius:30px;background:#e5f1e9;color:#1c6040;padding:6px 9px}
+.summer-admin{margin-top:18px;padding:12px;background:#f8f9f8;border:1px solid #e5e9e7;border-radius:11px}
+.summer-admin summary{cursor:pointer;font-size:12px;color:#7d8882;font-weight:700}
+.bf29-checkrow{border-top:1px solid #ebeeec;padding:10px 0;display:flex;flex-direction:column;gap:4px}
+.bf29-checkrow label{font-weight:700;display:flex;gap:10px;align-items:center}
+.bf29-checkrow input[type=checkbox]{width:19px;height:19px;accent-color:#176b4a}
+@media(max-width:550px){.summer-bars{gap:3px}.summer-bars span{min-height:16px}}
