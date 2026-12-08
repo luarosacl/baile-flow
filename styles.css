@@ -64,3 +64,13 @@
 .bf29-checkrow label{font-weight:700;display:flex;gap:10px;align-items:center}
 .bf29-checkrow input[type=checkbox]{width:19px;height:19px;accent-color:#176b4a}
 @media(max-width:550px){.summer-bars{gap:3px}.summer-bars span{min-height:16px}}
+
+/* V32 · señales visuales de créditos y asistencias históricas */
+.historyDates .presenceDate.credit{background:#fff5d6;color:#775611;border-color:#f3dda0;min-height:49px;min-width:56px;line-height:1.12}
+.historyDates .presenceDate.credit small{font-size:10px;font-weight:800;color:#775611;line-height:1.12;margin-top:3px}
+.summer-bars{display:grid;grid-template-columns:repeat(var(--summer-cols,4),minmax(0,1fr));gap:6px;min-height:0;margin:13px 0 9px}
+.summer-bars span{display:flex;flex-direction:column;justify-content:center;align-items:center;min-width:0;min-height:48px;border-radius:7px;padding:4px 2px;background:#d8eee0}
+.summer-bars span.used{background:#176b4a;color:white}
+.summer-bars span b{font-size:12px;font-weight:800;line-height:1.25;white-space:nowrap}
+.summer-bars span small{font-size:10px;font-weight:750;line-height:1.2;margin-top:2px}
+@media(max-width:550px){.summer-bars{gap:5px}.summer-bars span{min-height:45px}.summer-bars span b{font-size:11px}.summer-bars span small{font-size:9px}}
