@@ -1,4 +1,4 @@
-# Baile Flow V32 — Proyecto Verano
+# Baile Flow V33 — Proyecto Verano
 
 Basado en el código original V28.1; conserva la gestión histórica de clases, ciclos, reposiciones y finanzas. Agrega la sección **Paquetes** para Iquique.
 
@@ -21,7 +21,7 @@ Funciona todavía con `localStorage` local, sin sincronización entre dispositiv
 ## Advertencias
 - La importación de backups reemplaza los datos de este navegador; exporta antes de importar.
 - Las clases de Iquique de verano se registran en la nueva sección **Paquetes**, independientemente de las turmas históricas. Revisar/actualizar las turmas activas antiguas conforme al calendario real para evitar duplicar la agenda.
-- Después de instalar, verificar que la cabecera diga V32 y comprobar la información antes de registrar nuevas operaciones.
+- Después de instalar, verificar que la cabecera diga V33 y comprobar la información antes de registrar nuevas operaciones.
 
 
 ## Migración con trazabilidad
@@ -39,14 +39,14 @@ Funciona todavía con `localStorage` local, sin sincronización entre dispositiv
 - No modifica ningún pago histórico, otros créditos o compras. Exportar backup actual antes de instalar esta actualización.
 
 ## Identificación de versión
-- La cabecera visible muestra «V32».
-- La pestaña del navegador muestra «Baile Flow · V32».
-- El README y el manifiesto reflejan V32.
+- La cabecera visible muestra «V33».
+- La pestaña del navegador muestra «Baile Flow · V33».
+- El README y el manifiesto reflejan V33.
 - Los archivos JS/CSS usan un nuevo identificador de caché para facilitar la carga de la versión actualizada.
-- El backup exportado indica `version: V32`.
+- El backup exportado indica `version: V33`.
 
 
-## Cambios V32 — asistencia y pagos retroactivos
+## Cambios V33 — asistencia y pagos retroactivos
 - Se permite crear clases con fechas anteriores a la fecha actual y marcar asistencias pasadas.
 - Las asistencias anteriores a la fecha real de compra **exigen confirmación explícita**, pero no se falsifica ni modifica la fecha del pago.
 - La activación se recalcula desde la primera asistencia histórica registrada cuando corresponda; las fechas de validez se calculan cronológicamente.
@@ -54,8 +54,15 @@ Funciona todavía con `localStorage` local, sin sincronización entre dispositiv
 - Las compras permiten fecha real retroactiva. Un error en la fecha de pago registrada puede corregirse en «Paquete > Más opciones > Gestión excepcional» con motivo y rastro administrativo.
 - Mantiene intactas las funciones de gestión de crédito antiguo y anulación de duplicados de V30.
 
-## Cambios V32 — tarjetas visuales
+## Cambios V33 — tarjetas visuales
 - En el ciclo histórico, la clase marcada como «Convertida en crédito» se muestra con su fecha y etiqueta «Crédito», con fondo amarillo suave de la misma familia visual que el aviso del ciclo. Se mantiene protegida contra registro de presencia o falta.
 - En cada paquete de verano, las clases usadas muestran fecha `DD/MM` y día abreviado en español chileno (LUN, MAR, MIÉ, JUE, VIE, SÁB, DOM). Se ordenan cronológicamente, incluso si las asistencias se cargan más tarde y fuera de orden.
 - Las casillas todavía disponibles quedan vacías y verde claro. En paquetes de 8 o 12 clases, las casillas se distribuyen en filas de cuatro para preservar la lectura en celular.
 - Esta entrega modifica la presentación de los registros; no convierte ni registra créditos y no altera los pagos, clases, presencias ni información histórica guardados.
+
+## Cambios V33 — modalidades y calendario
+- Cada casilla de asistencia utilizada en los paquetes del Proyecto Verano muestra **DD/MM**, abreviatura del día en español y modalidad **SB** (Samba Básico), **ST** (Samba Técnico) o **RB** (Ritmos Brasileiros). Los datos provienen de la clase registrada; no se vuelven a introducir manualmente.
+- Inicio > Calendario reúne las clases históricas y las clases de Paquetes del Proyecto Verano, incluidas las retroactivas, con sus fechas reales.
+- Las clases antiguas de Alto Hospicio (Semillarbol / Alto Hospicio) se identifican como **AH** en el calendario.
+- Al tocar un día aparecen tanto las clases antiguas como las de Proyecto Verano; estas últimas ofrecen acceso directo a sus presencias y edición.
+- Los códigos SB/ST/RB indican modalidad y AH indica ubicación. La distinción visual no cambia los registros ni los cálculos financieros.
