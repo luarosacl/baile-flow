@@ -89,7 +89,7 @@
 .bf33-detail-code{display:inline-block;background:#176b4a;color:#fff;padding:2px 6px;border-radius:4px;font-size:11px}
 @media(max-width:550px){.calCell{padding:4px 2px;min-height:57px}.bf33-cal-tags{gap:2px}.bf33-cal-tag{min-width:19px;padding:2px;font-size:8px}.summer-bars span.used{min-height:65px}}
 
-/* V35 · acceso directo a presencias y créditos desde el perfil */
+/* V36 · acceso directo a presencias y créditos desde el perfil */
 .summer-bars button.bf35-slot{display:flex;flex-direction:column;justify-content:center;align-items:center;min-width:0;min-height:62px;border:0;border-radius:7px;padding:4px 2px;background:#d8eee0;color:#176b4a;cursor:pointer;font-weight:700;width:100%;box-shadow:none}
 .summer-bars button.bf35-slot.used{background:#176b4a;color:#fff;min-height:69px}
 .summer-bars button.bf35-slot b{font-size:12px;line-height:1.25;white-space:nowrap}
