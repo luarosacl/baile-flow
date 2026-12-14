@@ -1,6 +1,11 @@
-# Baile Flow V38 · Proyecto Verano
+# Baile Flow V39 · Proyecto Verano
 
-## Novedades V38
+## Novedades V39
+
+- **Ampliar paquete** en Ver detalles → Más opciones · Gestión excepcional. Se incrementa cantidad y precio total, sin recrear la compra, preservando las asistencias, los créditos usados y la vigencia original. Admite la diferencia pagada con fecha real y método; si no pagó toda la diferencia, queda pendiente.
+- No permite ampliar paquetes recibidos o ya repartidos por transferencia excepcional; esos casos requieren revisión administrativa para evitar desajustes.
+- El sistema nunca registra otra vez ingresos anteriores: solo el dinero adicional introducido.
+
 
 - **Observaciones rápidas**: nota de una línea dentro del perfil de cada alumna, editable y guardada automáticamente al salir del campo. Se conserva en el backup JSON. Las observaciones extensas anteriores siguen separadas.
 - **Gestión excepcional > Transferir clases disponibles**: desde los detalles del paquete, bajo «Más opciones · Gestión excepcional». Transfiere solo clases no utilizadas a otra alumna ya registrada; no mueve pagos, créditos ni ingresos y conserva fecha de activación y vencimiento. Las asistencias ya realizadas permanecen en el paquete de origen. Se registra un historial administrativo de la excepción.
@@ -29,7 +34,7 @@ Funciona todavía con `localStorage` local, sin sincronización entre dispositiv
 ## Advertencias
 - La importación de backups reemplaza los datos de este navegador; exporta antes de importar.
 - Las clases de Iquique de verano se registran en la nueva sección **Paquetes**, independientemente de las turmas históricas. Revisar/actualizar las turmas activas antiguas conforme al calendario real para evitar duplicar la agenda.
-- Después de instalar, verificar que la cabecera diga V37 y comprobar la información antes de registrar nuevas operaciones.
+- Después de instalar, verificar que la cabecera diga V39 y comprobar la información antes de registrar nuevas operaciones.
 
 
 ## Migración con trazabilidad
@@ -47,11 +52,11 @@ Funciona todavía con `localStorage` local, sin sincronización entre dispositiv
 - No modifica ningún pago histórico, otros créditos o compras. Exportar backup actual antes de instalar esta actualización.
 
 ## Identificación de versión
-- La cabecera visible muestra «V37».
-- La pestaña del navegador muestra «Baile Flow · V37».
-- El README y el manifiesto reflejan V37.
+- La cabecera visible muestra «V39».
+- La pestaña del navegador muestra «Baile Flow · V39».
+- El README y el manifiesto reflejan V39.
 - Los archivos JS/CSS usan un nuevo identificador de caché para facilitar la carga de la versión actualizada.
-- El backup exportado indica `version: V37`.
+- El backup exportado indica `version: V39`.
 
 
 ## Cambios V37 — asistencia y pagos retroactivos
