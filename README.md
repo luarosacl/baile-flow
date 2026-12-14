@@ -1,4 +1,12 @@
-# Baile Flow V37 — Proyecto Verano
+# Baile Flow V38 · Proyecto Verano
+
+## Novedades V38
+
+- **Observaciones rápidas**: nota de una línea dentro del perfil de cada alumna, editable y guardada automáticamente al salir del campo. Se conserva en el backup JSON. Las observaciones extensas anteriores siguen separadas.
+- **Gestión excepcional > Transferir clases disponibles**: desde los detalles del paquete, bajo «Más opciones · Gestión excepcional». Transfiere solo clases no utilizadas a otra alumna ya registrada; no mueve pagos, créditos ni ingresos y conserva fecha de activación y vencimiento. Las asistencias ya realizadas permanecen en el paquete de origen. Se registra un historial administrativo de la excepción.
+- El paquete recibido muestra sus clases, sin una marca visible de “compartido” en los casilleros del perfil. En los registros administrativos se conserva trazabilidad.
+- Paquetes con pagos pendientes, congelados o vencidos no permiten la transferencia. La cantidad se valida antes de confirmar.
+- **Importante:** para una hija que también asistió a una clase pasada, primero realiza la transferencia y luego registra su presencia retroactivamente en esa misma clase desde su perfil.
 
 Basado en el código original V28.1; conserva la gestión histórica de clases, ciclos, reposiciones y finanzas. Agrega la sección **Paquetes** para Iquique.
 
