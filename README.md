@@ -1,6 +1,21 @@
-# Baile Flow V39 · Proyecto Verano
+# Baile Flow V40 · Proyecto Verano
 
-## Novedades V39
+## Novedades V40
+
+- **Clases y presencias por mes**: bloques plegables (Diciembre 2026, Enero 2027, etc.), con el mes actual abierto o, si no hay clases, el más reciente. Conserva las clases retroactivas en su fecha.
+- **Receso de ciclos regulares**: Iquique desde 01-12-2026, Alto Hospicio desde 01-01-2027, sin término automático. Se administra desde Turmas > Receso. La generación automática queda pausada y las clases antiguas no realizadas se ocultan del calendario y de la lista activa. Los registros con asistencias, pagos, vínculos de ciclos y créditos se conservan. Las clases pendientes de ciclos NO se convierten automáticamente: la docente debe revisar el crédito individual.
+- **Paquetes con pago pendiente**: el nuevo paquete sugiere $0 en dinero recibido y permite guardar y registrar presencias con saldo pendiente y confirmación de aviso. Posteriormente se usa Registrar pago desde el paquete, conservando fechas de cobro reales.
+- **Compatibilidad**: preserva V39, upgrades, transferencias excepcionales, créditos, notas y asistencia retroactiva.
+
+## Instalación
+Exportar backup actualizado y sustituir exactamente los cinco archivos del repositorio de GitHub: `index.html`, `app.js`, `styles.css`, `manifest.json`, `README.md`. No publicar el backup JSON. Verificar V40 en el título y aplicación.
+
+## Protección de datos
+El recesso no elimina ciclos ni registros asociados: solo oculta las clases que no ocurrieron y bloquea generación regular durante recesso. No concede créditos por faltas automáticamente. No se altera el almacenamiento local ni la estructura financiera previa.
+
+## Historial V39
+
+### Novedades V39
 
 - **Ampliar paquete** en Ver detalles → Más opciones · Gestión excepcional. Se incrementa cantidad y precio total, sin recrear la compra, preservando las asistencias, los créditos usados y la vigencia original. Admite la diferencia pagada con fecha real y método; si no pagó toda la diferencia, queda pendiente.
 - No permite ampliar paquetes recibidos o ya repartidos por transferencia excepcional; esos casos requieren revisión administrativa para evitar desajustes.

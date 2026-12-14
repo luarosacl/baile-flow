@@ -98,3 +98,13 @@
 .summer-bars button.bf35-slot:focus-visible{outline:3px solid #e1a537;outline-offset:2px}
 .bf35-credit-choice{background:#fff0c7!important;color:#76530e!important;border:1px solid #e2c47a!important}
 @media(max-width:550px){.summer-bars button.bf35-slot{min-height:60px}.summer-bars button.bf35-slot.used{min-height:68px}.summer-bars button.bf35-slot b{font-size:11px}.summer-bars button.bf35-slot small{font-size:9px}}
+
+/* V40 - bloques mensuales en clases de paquetes */
+.bf40-month{border:1px solid var(--line,#dce6df);border-radius:12px;margin:9px 0;overflow:hidden;background:#fff}
+.bf40-month>summary{padding:14px 13px;display:flex;justify-content:space-between;align-items:center;gap:12px;cursor:pointer;list-style:none}
+.bf40-month>summary::-webkit-details-marker{display:none}
+.bf40-month>summary:after{content:"▾";color:#617e70}
+.bf40-month[open]>summary{border-bottom:1px solid #e3ebe6;background:#f3f8f5}
+.bf40-month[open]>summary:after{content:"▴"}
+.bf40-month>.listitem{padding:12px;margin:0;border-top:1px solid #edf1ee;display:flex;align-items:center;gap:12px;justify-content:space-between}
+.bf40-month>.listitem button{flex-shrink:0}
