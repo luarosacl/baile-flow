@@ -1,4 +1,20 @@
-# Baile Flow V40 · Proyecto Verano
+# Baile Flow V41 · Proyecto Verano
+
+## Novedad V41 — Paquetes excepcionales de 2 y 3 clases
+
+- Se permiten paquetes de **1 a 24 clases**. Los paquetes de **2 o 3 clases son excepcionales** y requieren escribir manualmente un **precio total** (no se crea una tarifa pública ni se alteran los valores oficiales).
+- Se permite aplicar crédito ya reconocido, incluso la totalidad del precio, con **dinero recibido $0**, sin generar un nuevo pago ni contar nuevamente el crédito como ingreso.
+- Ejemplo: paquete de 3 clases, precio acordado $12.000, crédito aplicado $12.000, dinero recibido $0, saldo pendiente $0. La alumna recibe sus 3 clases, sin afectar el saldo de otras alumnas.
+- Se mantiene la posibilidad de registrar clases retroactivas y paquetes pendientes de pago. Las ventas existentes no se recalculan.
+- El formulario ahora indica expresamente qué dato corregir cuando el precio de un paquete excepcional no está informado.
+
+## Instalación
+
+Guardar un backup actualizado de V40; sustituir los cinco archivos `index.html`, `app.js`, `styles.css`, `manifest.json`, `README.md` del repositorio original. No subir el backup JSON a GitHub. Comprobar V41 en pantalla y en el título del navegador.
+
+## Histórico de cambios
+
+## Versión V40
 
 ## Novedades V40
 
